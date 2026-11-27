@@ -18,6 +18,7 @@ Durch eigene Projekte und kontinuierliche Weiterbildung vertiefe ich mein Wissen
 ---
 
 ## Certificates
+[![Credly](https://img.shields.io/badge/Credly-View%20Certificates-FF6B00?logo=credly&logoColor=white&style=flat-square)](https://www.credly.com/users/pascal-hassenberg/edit/badges/credly)
 
 [![PCEP](https://img.shields.io/badge/PCEP-Certified%20Entry--Level%20Python%20Programmer-3776AB?logo=python&logoColor=white&style=flat-square)](https://verify.openedg.org/?id=ecOO.tezS.EFHk)
 
