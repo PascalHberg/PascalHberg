@@ -13,9 +13,7 @@ Durch eigene Projekte und kontinuierliche Weiterbildung vertiefe ich mein Wissen
 
 ## Contact
 
-<a href="https://www.linkedin.com/in/pascal-ha%C3%9Fenberg-523480332/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=flat-square" alt="LinkedIn">
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=flat-square)](https://www.linkedin.com/in/pascal-ha%C3%9Fenberg-523480332/)
 ---
 
 ## Certificates
